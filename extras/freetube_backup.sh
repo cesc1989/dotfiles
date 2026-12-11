@@ -6,7 +6,7 @@
 # FreeTube solo lo uso en Linux Mint asi que la carpeta Documentos está en Español.
 
 FREETUBE_FOLDER="$HOME/.config/FreeTube"
-DESTINATION_FOLDER="$HOME/Documentos/Documentos/Otro Espacio/Degoogle/FreeTube-bkps"
+DESTINATION_FOLDER="$HOME/Documentos/Documentos/Personal/Degoogle/FreeTube-bkps"
 DATED_FOLDER=$(date +%Y-%-m-%d-%H-%M-%S)
 
 echo "Creando carpeta destino del backup $DATED_FOLDER"
